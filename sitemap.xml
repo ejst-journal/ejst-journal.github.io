@@ -111,3 +111,17 @@
   <url><loc>https://ejst-journal.github.io/articles/ejst-2026-583381-1329.html</loc></url>
   <url><loc>https://ejst-journal.github.io/articles/ejst-2026-588264-1334.html</loc></url>
 </urlset>
+<!-- Add these URL entries inside the existing <urlset> element of sitemap.xml -->
+<url>
+  <loc>https://ejst-journal.github.io/articles/ejst-2027-590121-1338.html</loc>
+</url>
+<url>
+  <loc>https://ejst-journal.github.io/issues/volume-7-issue-1.html</loc>
+</url>
+
+<url>
+  <loc>https://ejst-journal.github.io/issues/volume-7-issue-1.html</loc>
+</url>
+<url>
+  <loc>https://ejst-journal.github.io/articles/ejst-2027-590121-1338.html</loc>
+</url>
