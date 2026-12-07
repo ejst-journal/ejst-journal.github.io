@@ -2493,60 +2493,85 @@
     "year": 2026,
     "volume": 6
   },
-{
-  "issue": 1,
-  "order": 1,
-  "title": "Comparative Thermal and Aerodynamic Performance Assessment of Chimney Systems with Different Materials and Cross-Sectional Geometries Using Simulation",
-  "authors": [
-    "Figen Balo",
-    "Ahmet Karahan"
-  ],
-  "start_page": 1,
-  "end_page": 22,
-  "pages": "1-22",
-  "doi": "10.48309/ejst.2027.590121.1338",
-  "pdf": "assets/pdf/ejst.2027.590121.1338.pdf",
-  "slug": "ejst-2027-590121-1338",
-  "abstract": "The purpose of this study is to provide a comparative perspective on how building materials and cross-sectional geometry affect the thermal properties and aerodynamic performance of chimney systems. Alternative designs (eight in total: AISI 316L stainless steel, cast steel, welded steel, coated with refractory aluminum, and flexible steel pipe) were tested in circular and oval arrangements. KesaAladin was used for simulations based on the European EN 13384 calculation framework under a set of identical boiler operating and climate conditions for a natural gas heating system in Samsun, Türkiye. Pressure, flow velocity, temperature, gas density, and acoustic characteristics were investigated. The stainless-steel configuration had the highest chimney flow velocity (2.78 m/s) and flue-gas velocity (3.71 m/s) along with the maximum negative-pressure magnitude (66.4 Pa). Flex-steel reached the lowest corresponding velocities (i.e., 2.29 and 3.14 m/s, respectively) and the lowest maximum negative-pressure magnitude (60.7 Pa). The range of flue-gas temperatures was 156-158 °C, while the inner-wall temperature ranged from 118 to 131 °C. Generally speaking, the changes between circular and oval configurations were modest in comparison with the changes from the materials. These results illustrate why the choice of chimney configuration must account for material-dependent thermal and aerodynamic characteristics. The paper presents a universal, comparative engineering appraisal of alternative chimney designs without demonstrating energy savings or emissions reductions.",
-  "keywords": [
-    "Chimney system",
-    "Energy performance",
-    "Energy saving in buildings",
-    "Environmental pollution",
-    "KesaAladin software"
-  ],
-  "abstract_extracted": true,
-  "year": 2027,
-  "volume": 7
-},
-{
-  "year": 2027,
-  "volume": 7,
-  "issue": 1,
-  "order": 2,
-  "title": "Tuning Nickel Content in Graphene Oxide-TiO2 Nanocomposite for Enhanced Dye-Sensitized Solar Cells",
-  "authors": [
-    "Victoria Mofoluke Odebunmi",
-    "Tobi Samson Ogundeji",
-    "Omonike Mary Adedokun",
-    "Nicholas Oliseloke Anie",
-    "Oludele Adegboyega",
-    "Gabriel Ayinde Alamu",
-    "Yekinni Kolawole Sanusi",
-    "Oluwaseun Adedokun"
-  ],
-  "pages": "23-34",
-  "doi": "10.48309/ejst.2027.583206.1328",
-  "pdf": "assets/pdf/ejst.2027.583206.1328.pdf",
-  "slug": "ejst-2027-583206-1328",
-  "abstract": "Dye-Sensitized Solar Cells (DSSCs) are a type of third-generation photovoltaic cell that utilizes organic or synthetic dyes to absorb sunlight, and offers greater flexibility in application than conventional silicon-based solar cells. However, charge recombination on TiO2 photoanodes limits the efficiency of DSSCs by neutralizing photogenerated electrons before they can be collected. In this study, nickel-incorporated graphene oxide-titanium (IV) oxide (Ni-GO-TiO2) nanocomposites with varying Ni concentrations (1, 3, and 5%) were synthesized using sol-gel method and investigated as potential photoanode materials for improved DSSC performance. UV-Vis results displayed enhanced visible-light absorption and decrease in energy bandgap from 3.0 eV for pure TiO2 to approximately 2.6 eV for Ni-GO-TiO2 nanocomposites. FTIR and XRD analyses provided evidence of interactions among the constituent materials and changes in the structural properties of the TiO2 matrix while preserving the crystalline structure. SEM micrographs showed improved nanoparticle dispersion at lower concentrations, whereas higher Ni doping led to agglomeration. EDX analysis verified the presence of Ni, Ti, C, and O in the synthesized samples. Among the investigated samples, Ni-GO-TiO2 (3%) exhibited the most favorable structural and optical properties, indicating its potential as an efficient photoanode material for enhanced DSSC performance.",
-  "keywords": [
-    "Sol-gel",
-    "Nickel doping",
-    "Graphene Oxide",
-    "TiO2",
-    "Photoanode",
-    "Dye-sensitized solar cell"
-  ]
-}
+  {
+    "issue": 1,
+    "order": 1,
+    "title": "Comparative Thermal and Aerodynamic Performance Assessment of Chimney Systems with Different Materials and Cross-Sectional Geometries Using Simulation",
+    "authors": [
+      "Figen Balo",
+      "Ahmet Karahan"
+    ],
+    "start_page": 1,
+    "end_page": 22,
+    "pages": "1-22",
+    "doi": "10.48309/ejst.2027.590121.1338",
+    "pdf": "assets/pdf/ejst.2027.590121.1338.pdf",
+    "slug": "ejst-2027-590121-1338",
+    "abstract": "The purpose of this study is to provide a comparative perspective on how building materials and cross-sectional geometry affect the thermal properties and aerodynamic performance of chimney systems. Alternative designs (eight in total: AISI 316L stainless steel, cast steel, welded steel, coated with refractory aluminum, and flexible steel pipe) were tested in circular and oval arrangements. KesaAladin was used for simulations based on the European EN 13384 calculation framework under a set of identical boiler operating and climate conditions for a natural gas heating system in Samsun, Türkiye. Pressure, flow velocity, temperature, gas density, and acoustic characteristics were investigated. The stainless-steel configuration had the highest chimney flow velocity (2.78 m/s) and flue-gas velocity (3.71 m/s) along with the maximum negative-pressure magnitude (66.4 Pa). Flex-steel reached the lowest corresponding velocities (i.e., 2.29 and 3.14 m/s, respectively) and the lowest maximum negative-pressure magnitude (60.7 Pa). The range of flue-gas temperatures was 156-158 °C, while the inner-wall temperature ranged from 118 to 131 °C. Generally speaking, the changes between circular and oval configurations were modest in comparison with the changes from the materials. These results illustrate why the choice of chimney configuration must account for material-dependent thermal and aerodynamic characteristics. The paper presents a universal, comparative engineering appraisal of alternative chimney designs without demonstrating energy savings or emissions reductions.",
+    "keywords": [
+      "Chimney system",
+      "Energy performance",
+      "Energy saving in buildings",
+      "Environmental pollution",
+      "KesaAladin software"
+    ],
+    "abstract_extracted": true,
+    "year": 2027,
+    "volume": 7
+  },
+  {
+    "year": 2027,
+    "volume": 7,
+    "issue": 1,
+    "order": 2,
+    "title": "Tuning Nickel Content in Graphene Oxide-TiO2 Nanocomposite for Enhanced Dye-Sensitized Solar Cells",
+    "authors": [
+      "Victoria Mofoluke Odebunmi",
+      "Tobi Samson Ogundeji",
+      "Omonike Mary Adedokun",
+      "Nicholas Oliseloke Anie",
+      "Oludele Adegboyega",
+      "Gabriel Ayinde Alamu",
+      "Yekinni Kolawole Sanusi",
+      "Oluwaseun Adedokun"
+    ],
+    "pages": "23-34",
+    "doi": "10.48309/ejst.2027.583206.1328",
+    "pdf": "assets/pdf/ejst.2027.583206.1328.pdf",
+    "slug": "ejst-2027-583206-1328",
+    "abstract": "Dye-Sensitized Solar Cells (DSSCs) are a type of third-generation photovoltaic cell that utilizes organic or synthetic dyes to absorb sunlight, and offers greater flexibility in application than conventional silicon-based solar cells. However, charge recombination on TiO2 photoanodes limits the efficiency of DSSCs by neutralizing photogenerated electrons before they can be collected. In this study, nickel-incorporated graphene oxide-titanium (IV) oxide (Ni-GO-TiO2) nanocomposites with varying Ni concentrations (1, 3, and 5%) were synthesized using sol-gel method and investigated as potential photoanode materials for improved DSSC performance. UV-Vis results displayed enhanced visible-light absorption and decrease in energy bandgap from 3.0 eV for pure TiO2 to approximately 2.6 eV for Ni-GO-TiO2 nanocomposites. FTIR and XRD analyses provided evidence of interactions among the constituent materials and changes in the structural properties of the TiO2 matrix while preserving the crystalline structure. SEM micrographs showed improved nanoparticle dispersion at lower concentrations, whereas higher Ni doping led to agglomeration. EDX analysis verified the presence of Ni, Ti, C, and O in the synthesized samples. Among the investigated samples, Ni-GO-TiO2 (3%) exhibited the most favorable structural and optical properties, indicating its potential as an efficient photoanode material for enhanced DSSC performance.",
+    "keywords": [
+      "Sol-gel",
+      "Nickel doping",
+      "Graphene Oxide",
+      "TiO2",
+      "Photoanode",
+      "Dye-sensitized solar cell"
+    ]
+  },
+  {
+    "year": 2027,
+    "volume": 7,
+    "issue": 1,
+    "order": 3,
+    "title": "Solvothermal Synthesis and Characterization of Single- and Mixed-Linker Zinc Oxalate and Adipate Frameworks",
+    "authors": [
+      "Kaana Asemave"
+    ],
+    "start_page": 35,
+    "end_page": 43,
+    "pages": "35-43",
+    "doi": "10.48309/ejst.2027.584965.1331",
+    "pdf": "assets/pdf/ejst.2027.584965.1331.pdf",
+    "slug": "ejst-2027-584965-1331",
+    "abstract": "Three zinc dicarboxylate frameworks (zinc oxalate, Zn-OX; zinc adipate, Zn-AP; and a mixed-linker oxalate–adipate material, Zn-OX-AP) were prepared from zinc acetate dihydrate, oxalic acid dihydrate, and adipic acid in dimethylformamide (DMF) at 120 °C for 18 h. The zinc-to-acid molar ratio was 1:1, and the mixed-linker material used equimolar oxalic and adipic acids. Isolated gravimetric yields were 47% (Zn-OX), 48% (Zn-AP), and 37% (Zn-OX-AP). All three solids were insoluble in water, ethanol, methanol, DMF, acetone, and hexane in qualitative immersion tests. FTIR spectra showed carboxylate stretching bands at about 1,584–1,592 cm⁻¹ and 1,450 cm⁻¹, consistent with coordination of deprotonated carboxylate groups to zinc. Powder XRD showed that all three materials are crystalline, with the principal reflections between 2θ ≈ 10° and 35° and none of significant intensity below 10°. The Zn-OX pattern agrees with that of zinc oxalate dihydrate, the Zn-AP pattern is different, and the Zn-OX-AP pattern contains reflections near those of both parent materials, so formation of a single mixed-linker phase could not be confirmed. Apparent crystallite sizes from the Scherrer equation (K = 0.9) were 21, 9, and 25 nm for the most intense reflections of Zn-OX, Zn-AP, and Zn-OX-AP, respectively, and 8–31 nm across the five strongest reflections of each pattern, without a systematic reduction in linker mixing. SEM at 1,000× showed agglomerated particles whose texture differs qualitatively among the samples. Porosity, surface area, thermal stability, and functional performance were not measured; the materials are therefore reported as characterized candidates for future adsorption and catalysis studies.",
+    "keywords": [
+      "Metal-Organic Frameworks",
+      "Zinc",
+      "Dicarboxylate linkers",
+      "Mixed-linker",
+      "Solvothermal synthesis"
+    ],
+    "abstract_extracted": true
+  }
 ]
