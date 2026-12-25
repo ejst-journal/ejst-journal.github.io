@@ -1,52 +1,29 @@
 (function () {
   "use strict";
-  const container = document.querySelector(".article-bottom-nav");
-  if (!container) return;
-
-  const issueUrl = container.dataset.issueUrl || "../issues/volume-7-issue-1.html";
-  const currentSlug = window.location.pathname.split("/").pop().replace(/\.html?$/i, "");
-
-  fetch("../articles.json")
-    .then(function (response) {
-      if (!response.ok) throw new Error("Could not load articles.json");
-      return response.json();
+  function articleSort(a, b) {
+    return (a.year - b.year) || (a.volume - b.volume) || (a.issue - b.issue) || (a.order - b.order);
+  }
+  function makeLink(label, article, className) {
+    var a = document.createElement("a");
+    a.className = className || "article-nav-link";
+    a.href = article.slug + ".html";
+    a.textContent = label + ": " + article.title;
+    return a;
+  }
+  fetch("../data/articles.json")
+    .then(function (response) { if (!response.ok) throw new Error("Unable to load article archive"); return response.json(); })
+    .then(function (articles) {
+      articles.sort(articleSort);
+      var currentSlug = location.pathname.split("/").pop().replace(/\.html$/, "");
+      var index = articles.findIndex(function (article) { return article.slug === currentSlug; });
+      var nav = document.querySelector(".article-bottom-nav");
+      if (!nav || index < 0) return;
+      nav.textContent = ""; nav.setAttribute("aria-label", "Previous and next articles");
+      nav.style.display = "flex"; nav.style.justifyContent = "space-between"; nav.style.gap = "1rem"; nav.style.flexWrap = "wrap";
+      if (index > 0) nav.appendChild(makeLink("Previous article", articles[index - 1], "article-nav-prev"));
+      else { var start = document.createElement("span"); start.className = "article-nav-empty"; start.textContent = "First article in archive"; nav.appendChild(start); }
+      if (index < articles.length - 1) nav.appendChild(makeLink("Next article", articles[index + 1], "article-nav-next"));
+      else { var end = document.createElement("span"); end.className = "article-nav-empty"; end.textContent = "Latest article in archive"; nav.appendChild(end); }
     })
-    .then(function (items) {
-      const ordered = items.slice().sort(function (a, b) {
-        return (a.year - b.year) || (a.volume - b.volume) ||
-               (a.issue - b.issue) || (a.order - b.order);
-      });
-      const index = ordered.findIndex(function (item) {
-        return item.slug === currentSlug;
-      });
-      if (index < 0) return;
-
-      const nav = document.createElement("nav");
-      nav.className = "article-navigation";
-      nav.setAttribute("aria-label", "Previous and next article");
-
-      if (index > 0) {
-        const previous = document.createElement("a");
-        previous.className = "previous-article";
-        previous.href = ordered[index - 1].slug + ".html";
-        previous.textContent = "← Previous Article";
-        nav.appendChild(previous);
-      }
-      if (index < ordered.length - 1) {
-        const next = document.createElement("a");
-        next.className = "next-article";
-        next.href = ordered[index + 1].slug + ".html";
-        next.textContent = "Next Article →";
-        nav.appendChild(next);
-      }
-      const issueLink = document.createElement("a");
-      issueLink.className = "issue-contents-link";
-      issueLink.href = issueUrl;
-      issueLink.textContent = "Back to Issue Contents";
-      nav.appendChild(issueLink);
-      container.appendChild(nav);
-    })
-    .catch(function (error) {
-      console.warn("EJST article navigation:", error);
-    });
+    .catch(function (error) { console.error("EJST article navigation:", error); });
 })();
