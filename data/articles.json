@@ -2588,10 +2588,20 @@
       "Sanjivani Sonar",
       "Jagannath Godse"
     ],
+    "start_page": 44,
+    "end_page": 53,
     "pages": "44-53",
     "doi": "10.48309/ejst.2027.581683.1317",
     "pdf": "assets/pdf/ejst.2027.581683.1317.pdf",
     "slug": "ejst-2027-581683-1317",
-    "abstract": "The present study prioritizes the synthesis of a novel quinoline-based thiosemicarbazone ligand, (E)-2-((2-chloro-8-methylquinolin-3-yl)methylene) hydrazinecarbothioamide, and its related transition-metal complexes. The ligand is based on a quinoline nucleus and a thiosemicarbazone moiety. It is structurally optimized for strong chelation to nitrogen and sulfur donor atoms. C, H, and N were determined by elemental analysis. The ligand and its metal complexes were characterized by UV, FTIR, 1H-NMR, mass spectroscopy, and thermogravimetric analysis."
+    "abstract": "The present study prioritizes the synthesis of a novel quinoline-based thiosemicarbazone ligand, (E)-2-((2-chloro-8-methylquinolin-3-yl)methylene) hydrazinecarbothioamide, and its related transition-metal complexes. The ligand is based on a quinoline nucleus and a thiosemicarbazone moiety. It is structurally optimized for strong chelation to nitrogen and sulfur donor atoms. C, H, and N were determined by elemental analysis. The ligand and its metal complexes were characterized by UV, FTIR, 1H-NMR, mass spectroscopy, and thermogravimetric analysis. These analyses were performed to characterize the metal-ligand complexes formed in the reaction and to determine their structures and coordination stability. The main objective was to design quinoline-based molecules with enhanced thermal stability and biological properties. The results from experimentation have shown that the coordination of these transition-metal ions enhances antibacterial activity significantly as compared to the related baseline ligand. The results indicate that transition-metal complexes are promising as effective basic scaffolds for future studies in pharmaceutical development and advanced medicinal chemistry applications.",
+    "keywords": [
+      "Thiosemicarbazone Schiff Base ligand",
+      "Biological activity",
+      "Coordination compound",
+      "Quinoline",
+      "Transition metal"
+    ],
+    "abstract_extracted": true
   }
 ]
